@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 20px;
+}
+
+.menu {
+    display: flex;
+    background-color: cornflowerblue;
+    border: 1px solid mediumblue;
+    margin-bottom: 40px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.item.active {
+    background-color: white;
+    color: cornflowerblue;
+}
+
+.menu-a {
+    justify-content: space-between;
+}
+
+.menu-b {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.menu-c {
+    justify-content: center;
+}
+
+/* Обмеження ширини для блоків d, e, f, g щоб текст переносився як на фото */
+.menu-d .item,
+.menu-e .item,
+.menu-f .item,
+.menu-g .item {
+    width: 125px;
+}
+
+.menu-d {
+    justify-content: center;
+    align-items: stretch;
+}
+
+.menu-d .item {
+    border: 1px solid mediumblue;
+    align-items: flex-start;
+}
+
+.menu-e {
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-e .item {
+    border: 1px solid mediumblue;
+}
+
+.menu-f {
+    justify-content: flex-end;
+}
+
+.menu-f .item {
+    border: 1px solid mediumblue;
+    align-self: center;
+}
+
+.menu-g {
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.menu-g .item {
+    border: 1px solid mediumblue;
+}
+
+.menu-h {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+}
+
+.menu-i {
+    flex-direction: column;
+    width: 350px;
+}
+.menu-i .item {
+    justify-content: flex-start;
+    padding: 15px 20px;
+    border: 1px solid mediumblue;
+}

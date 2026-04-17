@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.header, .aside-1, .main-content, .aside-2, .footer {
+    padding: 20px;
+}
+
+.header {
+    background-color: cyan;
+    flex: 1 1 100%;
+}
+
+.aside-1 {
+    background-color: magenta;
+    flex: 1 1 200px;
+}
+
+.main-content {
+    background-color: limegreen;
+    flex: 2 1 350px;
+    text-align: left;
+}
+
+.aside-2 {
+    background-color: yellow;
+    flex: 1 1 200px;
+}
+
+.footer {
+    background-color: blue;
+    color: white;
+    flex: 1 1 100%;
+}
